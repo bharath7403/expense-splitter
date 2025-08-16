@@ -1,0 +1,252 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+body {
+    background: linear-gradient(135deg, #091442, #173459);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Container */
+.container {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(14px);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+    width: 420px;
+    text-align: center;
+}
+
+/* Title */
+.title {
+    font-size: 28px;
+    color: #ffcc00;
+}
+
+/* Input Section */
+.input-section input, button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.input-section input {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+.input-section button {
+    background: #ffcc00;
+    color: #172a50;
+    cursor: pointer;
+}
+.input-section button:hover {
+    background: #ffaa00;
+}
+
+/* Expenses List */
+.expenses-list {
+    margin-top: 20px;
+}
+.expenses-list h2 {
+    color: #ffcc00;
+}
+
+/* Calculate Button */
+.calculate-btn {
+    width: 100%;
+    padding: 12px;
+    background: #ffcc00;
+    color: #172a50;
+    border-radius: 8px;
+}
+.calculate-btn:hover {
+    background: #ffaa00;
+}
+/* History Button */
+.history-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: #ffcc00;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 8px;
+    color: #172a50;
+    font-weight: bold;
+    transition: transform 0.2s ease-in-out;
+}
+.history-btn:hover {
+    transform: scale(1.1);
+}
+
+/* Back Button */
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #ffcc00;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 8px;
+    color: #172a50;
+    font-weight: bold;
+    transition: transform 0.2s ease-in-out;
+}
+.back-btn:hover {
+    transform: scale(1.1);
+}
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+body {
+    background: linear-gradient(135deg, #091442, #173459);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Container */
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    width: 420px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+.container:hover {
+    transform: scale(1.04);
+}
+
+/* Title */
+.title {
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    color: #ffcc00;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Input Section */
+.input-section input, button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease-in-out;
+}
+.input-section input {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+.input-section input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+.input-section button {
+    background: #ffcc00;
+    color: #172a50;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out, transform 0.2s ease-in-out;
+}
+.input-section button:hover {
+    background: #ffaa00;
+    transform: scale(1.05);
+}
+
+/* Expenses List */
+.expenses-list {
+    margin-top: 20px;
+    animation: fadeInUp 1s ease-in-out;
+}
+.expenses-list h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #ffcc00;
+}
+ul {
+    list-style: none;
+    text-align: left;
+}
+ul li {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    transition: all 0.3s ease-in-out;
+}
+ul li:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Calculate Button */
+.calculate-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #ffcc00;
+    color: #172a50;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out, background 0.3s ease-in-out;
+}
+.calculate-btn:hover {
+    background: #ffaa00;
+    transform: scale(1.05);
+}
+
+/* Result Section */
+.result {
+    margin-top: 20px;
+    animation: fadeInUp 1.5s ease-in-out;
+}
+.result h2 {
+    font-size: 20px;
+    color: #ffcc00;
+}
+.result ul li {
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

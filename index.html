@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Splitter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- History Button -->
+    <a href="history.html" class="history-btn">📜 History</a>
+
+    <div class="container">
+        <h1 class="title">💰 Expense Splitter</h1>
+        
+        <div class="input-section">
+            <input type="text" id="name" placeholder="Enter Name">
+            <input type="number" id="amount" placeholder="Enter Amount">
+            <button onclick="addExpense()">➕ Add Expense</button>
+        </div>
+
+        <div class="expenses-list">
+            <h2>📝 Expenses</h2>
+            <ul id="expense-list"></ul>
+        </div>
+
+        <button class="calculate-btn" onclick="calculateSplit()">📊 Calculate Split</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

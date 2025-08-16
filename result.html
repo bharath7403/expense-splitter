@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Split Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="title">💸 Who Pays Whom?</h1>
+        
+        <ul id="result-list"></ul>
+
+        <a href="index.html" class="back-btn">🔙 Back to Home</a>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const results = JSON.parse(localStorage.getItem("splitResults")) || [];
+            const resultList = document.getElementById("result-list");
+
+            resultList.innerHTML = "";
+            if (results.length === 0) {
+                resultList.innerHTML = "<li>No payments required. Everyone is settled!</li>";
+            } else {
+                results.forEach(entry => {
+                    let li = document.createElement("li");
+                    li.textContent = `${entry.payer} has to pay ₹${entry.amount} to ${entry.receiver}`;
+                    resultList.appendChild(li);
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>

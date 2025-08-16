@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="title">📜 Transaction History</h1>
+        
+        <ul id="history-list"></ul>
+
+        <button onclick="clearHistory()" class="clear-btn">🗑 Clear History</button>
+
+        <a href="index.html" class="back-btn">🔙 Back to Home</a>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const history = JSON.parse(localStorage.getItem("transactionHistory")) || [];
+            const historyList = document.getElementById("history-list");
+
+            historyList.innerHTML = "";
+            if (history.length === 0) {
+                historyList.innerHTML = "<li>No past transactions found.</li>";
+            } else {
+                history.forEach((transaction, index) => {
+                    let li = document.createElement("li");
+                    li.textContent = `Transaction ${index + 1}: ${transaction}`;
+                    historyList.appendChild(li);
+                });
+            }
+        });
+
+        function clearHistory() {
+            localStorage.removeItem("transactionHistory");
+            location.reload();
+        }
+    </script>
+
+</body>
+</html>
